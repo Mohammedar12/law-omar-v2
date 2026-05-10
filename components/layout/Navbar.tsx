@@ -71,7 +71,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link href={`/${locale}`} className="flex flex-col leading-tight group">
           <span className={`text-white   text-sm tracking-widest uppercase  `}>
-            {isRTL ? "مكتب د. عمر باخشب" : "Dr. Omar Bakhashab"}
+            {isRTL ? "مكتب د. عمر جون" : "Dr. Omar John"}
           </span>
           <span className="text-[var(--color-text-muted)] text-xs tracking-wider">
             {isRTL ? "للمحاماة والتحكيم" : "Law Firm · Jeddah"}
